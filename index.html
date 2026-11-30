@@ -1,0 +1,1190 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2a4268">
+<title>KR Contábil | Crescer faz parte do plano.</title>
+<meta name="description" content="KR Contábil. Inteligência contábil para empresas que querem crescer.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --blue:#2a4268;
+  --deep:#192d4b;
+  --dark:#14233b;
+  --gold:#a97e49;
+  --gold-light:#d4b487;
+  --cream:#f6f5f1;
+  --white:#fff;
+  --muted:#778393;
+  --line:rgba(42,66,104,.14);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  background:var(--cream);
+  color:var(--blue);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+a { text-decoration:none; color:inherit; }
+img { display:block; width:100%; }
+.container { width:min(1320px,calc(100% - 80px)); margin:auto; }
+
+/* NAVIGATION */
+header {
+  height:82px;
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(246,245,241,.94);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+}
+.nav {
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:34px;
+  line-height:.85;
+  font-weight:700;
+  letter-spacing:-3px;
+}
+.logo span { color:var(--gold); }
+.logo small {
+  display:block;
+  font-family:'DM Sans',sans-serif;
+  font-size:8px;
+  letter-spacing:3px;
+  margin-top:8px;
+  font-weight:800;
+}
+.nav-links { display:flex; gap:32px; align-items:center; }
+.nav-links a {
+  font-size:12px;
+  font-weight:700;
+  color:#69788a;
+  transition:.25s;
+}
+.nav-links a:hover { color:var(--gold); }
+.nav-cta {
+  padding:14px 21px;
+  background:var(--blue);
+  color:white;
+  font-size:11px;
+  font-weight:800;
+  transition:.3s;
+}
+.nav-cta:hover { background:var(--gold); transform:translateY(-3px); }
+.menu {
+  display:none;
+  background:none;
+  border:0;
+  color:var(--blue);
+  font-size:28px;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero {
+  background:var(--blue);
+  color:white;
+  position:relative;
+  min-height:710px;
+  overflow:hidden;
+}
+.hero::before {
+  content:"";
+  position:absolute;
+  width:680px;
+  height:680px;
+  border:1px solid #ffffff16;
+  border-radius:50%;
+  top:-290px;
+  left:42%;
+  box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05;
+}
+.hero::after {
+  content:"KR";
+  position:absolute;
+  right:-25px;
+  bottom:-180px;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:440px;
+  font-weight:700;
+  letter-spacing:-45px;
+  color:#ffffff09;
+}
+.hero-grid {
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:35px;
+  align-items:center;
+  padding:90px 0 105px;
+  position:relative;
+  z-index:2;
+}
+.hero-copy { position:relative; z-index:4; }
+.eyebrow {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:10px;
+  color:var(--gold-light);
+  font-weight:800;
+  margin-bottom:28px;
+}
+.eyebrow::before {
+  content:"";
+  width:32px;
+  height:2px;
+  background:var(--gold-light);
+}
+.hero h1 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(54px,6.4vw,88px);
+  line-height:.97;
+  letter-spacing:-5px;
+  font-weight:700;
+}
+.hero h1 span {
+  display:block;
+  color:var(--gold-light);
+}
+.hero-copy p {
+  max-width:390px;
+  color:#d4dce6;
+  font-size:14px;
+  line-height:1.8;
+  margin:28px 0 32px;
+}
+.hero-buttons { display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
+.gold-button {
+  background:var(--gold);
+  padding:18px 23px;
+  color:white;
+  display:inline-flex;
+  gap:28px;
+  align-items:center;
+  font-size:12px;
+  font-weight:800;
+  transition:.3s;
+}
+.gold-button:hover {
+  background:#c0925c;
+  transform:translateY(-4px);
+  box-shadow:0 15px 35px #101d3055;
+}
+.hero-link {
+  color:white;
+  font-size:11px;
+  border-bottom:1px solid #ffffff75;
+  padding-bottom:6px;
+}
+
+/* PHOTO COLLAGE */
+.hero-collage {
+  position:relative;
+  height:515px;
+}
+.hero-main-photo {
+  position:absolute;
+  top:0;
+  right:25px;
+  width:75%;
+  height:440px;
+  overflow:hidden;
+  border-radius:4px;
+}
+.hero-main-photo img {
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  animation:zoomIn 1.2s ease both;
+}
+.hero-main-photo::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,#14233b66,transparent 55%);
+}
+.hero-inset-photo {
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:43%;
+  height:225px;
+  border:8px solid var(--blue);
+  z-index:3;
+  overflow:hidden;
+  transform:rotate(-3deg);
+  box-shadow:0 15px 45px #101d3040;
+}
+.hero-inset-photo img { height:100%; object-fit:cover; }
+.hero-sticker {
+  position:absolute;
+  right:0;
+  bottom:36px;
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  background:var(--gold);
+  color:white;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  font-size:11px;
+  line-height:1.5;
+  font-weight:800;
+  z-index:5;
+  border:6px solid var(--blue);
+  animation:spin 25s linear infinite;
+}
+.hero-floating {
+  position:absolute;
+  top:35px;
+  left:-5px;
+  z-index:5;
+  background:var(--cream);
+  color:var(--blue);
+  padding:17px 20px;
+  box-shadow:0 12px 35px #101d3050;
+  animation:float 5s ease-in-out infinite;
+}
+.hero-floating strong {
+  display:block;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:21px;
+}
+.hero-floating small {
+  display:block;
+  font-size:9px;
+  color:#778393;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-top:4px;
+}
+
+/* RUNNING STRIP */
+.strip {
+  background:var(--gold);
+  color:white;
+  overflow:hidden;
+  padding:17px 0;
+}
+.strip-track {
+  display:flex;
+  width:max-content;
+  animation:marquee 32s linear infinite;
+}
+.strip span {
+  padding:0 28px;
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:2px;
+  white-space:nowrap;
+  text-transform:uppercase;
+}
+.strip b { color:#f1d9b8; margin-left:35px; }
+
+/* BIG STATEMENT */
+.statement { padding:125px 0 110px; }
+.statement-grid {
+  display:grid;
+  grid-template-columns:.65fr 1.35fr;
+  gap:80px;
+}
+.kicker {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-size:10px;
+  color:var(--gold);
+  letter-spacing:2px;
+  font-weight:800;
+  text-transform:uppercase;
+}
+.kicker::before {
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--gold);
+}
+.statement-aside p {
+  font-size:13px;
+  line-height:1.8;
+  color:var(--muted);
+  max-width:245px;
+  margin-top:22px;
+}
+.statement h2 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(40px,5.5vw,73px);
+  letter-spacing:-4px;
+  line-height:1.05;
+  max-width:850px;
+}
+.statement h2 span { color:var(--gold); }
+.statement-bottom {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  margin-top:30px;
+}
+.statement-bottom p {
+  color:#788492;
+  font-size:13px;
+  line-height:1.8;
+  max-width:500px;
+}
+.circle-link {
+  flex-shrink:0;
+  width:55px;
+  height:55px;
+  border:1px solid var(--gold);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--gold);
+  font-size:22px;
+  transition:.3s;
+}
+.circle-link:hover { background:var(--gold); color:white; transform:rotate(45deg); }
+
+/* PHOTO SHOWCASE */
+.showcase {
+  padding:15px 0 120px;
+}
+.showcase-grid {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  grid-template-rows:260px 260px;
+  gap:16px;
+}
+.showcase-photo {
+  position:relative;
+  overflow:hidden;
+  background:#d9ded9;
+}
+.showcase-photo:first-child { grid-row:span 2; }
+.showcase-photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.showcase-photo:hover img { transform:scale(1.07); }
+.showcase-photo::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,#14233b99,transparent 60%);
+  pointer-events:none;
+}
+.showcase-caption {
+  position:absolute;
+  bottom:24px;
+  left:27px;
+  z-index:2;
+  color:white;
+}
+.showcase-caption small {
+  display:block;
+  font-size:9px;
+  letter-spacing:2px;
+  color:var(--gold-light);
+  text-transform:uppercase;
+  font-weight:800;
+  margin-bottom:8px;
+}
+.showcase-caption strong {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(19px,2.4vw,29px);
+  line-height:1.1;
+}
+.showcase-number {
+  position:absolute;
+  top:20px;
+  right:20px;
+  z-index:2;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:12px;
+  color:white;
+  border:1px solid #ffffff90;
+  padding:9px 12px;
+}
+
+/* SERVICES */
+.services {
+  background:var(--deep);
+  color:white;
+  padding:105px 0 115px;
+  position:relative;
+  overflow:hidden;
+}
+.services::after {
+  content:"";
+  position:absolute;
+  width:500px;
+  height:500px;
+  border:1px solid #ffffff10;
+  border-radius:50%;
+  right:-150px;
+  top:-200px;
+  box-shadow:0 0 0 65px #ffffff05,0 0 0 130px #ffffff03;
+}
+.services-head {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:30px;
+  margin-bottom:48px;
+  position:relative;
+  z-index:2;
+}
+.services-head h2 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(40px,5vw,62px);
+  line-height:1.04;
+  letter-spacing:-3px;
+  margin-top:20px;
+}
+.services-head h2 span { color:var(--gold-light); }
+.services-head p {
+  color:#c1cbd8;
+  max-width:280px;
+  font-size:12px;
+  line-height:1.8;
+}
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  position:relative;
+  z-index:2;
+}
+.service {
+  min-height:260px;
+  padding:26px 22px;
+  background:#ffffff0b;
+  border:1px solid #ffffff1c;
+  transition:.35s;
+  position:relative;
+  overflow:hidden;
+}
+.service:hover {
+  background:#ffffff15;
+  transform:translateY(-8px);
+  border-color:var(--gold);
+}
+.service-icon {
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  border:1px solid var(--gold);
+  color:var(--gold-light);
+  border-radius:50%;
+  font-size:19px;
+  margin-bottom:45px;
+  transition:.4s;
+}
+.service:hover .service-icon {
+  background:var(--gold);
+  color:white;
+  transform:rotate(45deg);
+}
+.service small {
+  display:block;
+  font-size:9px;
+  color:var(--gold-light);
+  letter-spacing:2px;
+  font-weight:800;
+  margin-bottom:9px;
+}
+.service h3 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:21px;
+  letter-spacing:-.6px;
+}
+.service p {
+  color:#bac6d4;
+  font-size:11px;
+  line-height:1.7;
+  margin-top:10px;
+}
+
+/* PEOPLE / SUCCESS */
+.people {
+  padding:125px 0;
+}
+.people-grid {
+  display:grid;
+  grid-template-columns:.95fr 1.05fr;
+  gap:85px;
+  align-items:center;
+}
+.people-image {
+  position:relative;
+  height:540px;
+}
+.people-image img {
+  width:87%;
+  height:100%;
+  object-fit:cover;
+}
+.people-image::before {
+  content:"";
+  position:absolute;
+  width:55%;
+  height:55%;
+  background:var(--gold);
+  right:0;
+  bottom:-22px;
+  z-index:-1;
+}
+.people-badge {
+  position:absolute;
+  top:35px;
+  right:0;
+  background:var(--blue);
+  color:white;
+  width:180px;
+  padding:23px;
+}
+.people-badge strong {
+  display:block;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:29px;
+  color:var(--gold-light);
+}
+.people-badge span {
+  display:block;
+  font-size:10px;
+  line-height:1.6;
+  margin-top:5px;
+}
+.people-copy h2 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(40px,5vw,64px);
+  letter-spacing:-3.8px;
+  line-height:1.03;
+  margin:23px 0;
+}
+.people-copy h2 span { color:var(--gold); }
+.people-copy > p {
+  color:#75818f;
+  font-size:14px;
+  line-height:1.9;
+  max-width:470px;
+}
+.mini-points {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+.mini-points span {
+  padding:11px 14px;
+  background:#eae8e1;
+  font-size:10px;
+  font-weight:700;
+  color:var(--blue);
+}
+
+/* CTA */
+.cta {
+  background:#e8e5dd;
+  padding:95px 0;
+  position:relative;
+  overflow:hidden;
+}
+.cta::after {
+  content:"KR";
+  position:absolute;
+  right:-15px;
+  bottom:-130px;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:330px;
+  font-weight:700;
+  letter-spacing:-35px;
+  color:#2a426809;
+}
+.cta-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:35px;
+  position:relative;
+  z-index:2;
+}
+.cta h2 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(42px,5.5vw,72px);
+  line-height:1.02;
+  letter-spacing:-4px;
+  margin-top:18px;
+}
+.cta h2 span { color:var(--gold); }
+.cta-button {
+  background:var(--blue);
+  color:white;
+  padding:20px 25px;
+  display:inline-flex;
+  align-items:center;
+  gap:30px;
+  font-size:12px;
+  font-weight:800;
+  white-space:nowrap;
+  transition:.3s;
+}
+.cta-button:hover { background:var(--gold); transform:translateY(-4px); }
+
+/* FOOTER */
+footer {
+  background:var(--dark);
+  color:white;
+  padding:60px 0 24px;
+}
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:50px;
+  padding-bottom:55px;
+}
+.footer-brand p {
+  max-width:280px;
+  font-size:12px;
+  line-height:1.8;
+  color:#b7c1ce;
+  margin-top:20px;
+}
+.footer-col h4 {
+  font-size:10px;
+  color:var(--gold-light);
+  letter-spacing:2px;
+  margin-bottom:20px;
+  text-transform:uppercase;
+}
+.footer-col a,.footer-col p {
+  display:block;
+  color:#bdc7d3;
+  font-size:12px;
+  margin:13px 0;
+}
+.footer-col a:hover { color:var(--gold-light); }
+.footer-bottom {
+  padding-top:22px;
+  border-top:1px solid #ffffff22;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  font-size:10px;
+  color:#92a0b2;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:90;
+  width:59px;
+  height:59px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#21865c;
+  color:white;
+  font-size:24px;
+  box-shadow:0 10px 30px #14233b50;
+  animation:pulse 3s infinite;
+  transition:.3s;
+}
+.whatsapp:hover { transform:scale(1.1); }
+
+/* SCROLL ANIMATION */
+.reveal {
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+.reveal.visible { opacity:1; transform:translateY(0); }
+.delay-1 { transition-delay:.15s; }
+.delay-2 { transition-delay:.3s; }
+.delay-3 { transition-delay:.45s; }
+
+@keyframes marquee {
+  from { transform:translateX(0); }
+  to { transform:translateX(-50%); }
+}
+@keyframes zoomIn {
+  from { transform:scale(1.12); opacity:.5; }
+  to { transform:scale(1); opacity:1; }
+}
+@keyframes float {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-12px); }
+}
+@keyframes spin {
+  from { transform:rotate(0deg); }
+  to { transform:rotate(360deg); }
+}
+@keyframes pulse {
+  0%,100% { box-shadow:0 10px 30px #14233b50,0 0 0 0 #21865c55; }
+  50% { box-shadow:0 10px 30px #14233b50,0 0 0 13px #21865c00; }
+}
+
+/* MOBILE */
+@media(max-width:900px) {
+  .hero h1 { font-size:65px; }
+  .hero-grid { gap:20px; }
+  .services-grid { grid-template-columns:repeat(2,1fr); }
+  .people-grid { gap:45px; }
+}
+@media(max-width:680px) {
+  .container { width:calc(100% - 38px); }
+  header { height:72px; }
+  .menu { display:block; }
+  .nav-cta { display:none; }
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:72px;
+    left:0;
+    right:0;
+    background:var(--cream);
+    padding:25px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:23px;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-links.open { display:flex; }
+  .hero-grid {
+    grid-template-columns:1fr;
+    padding:72px 0 75px;
+    gap:50px;
+  }
+  .hero h1 { font-size:57px; letter-spacing:-3.8px; }
+  .hero-copy p { font-size:13px; }
+  .hero-collage { height:390px; margin:0 7px; }
+  .hero-main-photo { width:82%; height:335px; right:5px; }
+  .hero-inset-photo { width:46%; height:170px; }
+  .hero-sticker { width:100px; height:100px; font-size:9px; right:-5px; bottom:18px; }
+  .hero-floating { top:15px; left:-4px; padding:12px; }
+  .hero-floating strong { font-size:17px; }
+  .statement { padding:85px 0; }
+  .statement-grid { grid-template-columns:1fr; gap:32px; }
+  .statement h2 { font-size:47px; letter-spacing:-3px; }
+  .statement-bottom { align-items:flex-end; }
+  .showcase { padding:0 0 85px; }
+  .showcase-grid {
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:300px 200px;
+    gap:9px;
+  }
+  .showcase-photo:first-child { grid-column:span 2; grid-row:auto; }
+  .showcase-caption { left:15px; bottom:15px; }
+  .showcase-caption strong { font-size:19px; }
+  .showcase-caption small { font-size:8px; }
+  .services { padding:85px 0; }
+  .services-head { display:block; }
+  .services-head p { margin-top:20px; }
+  .services-grid { grid-template-columns:1fr 1fr; gap:8px; }
+  .service { padding:18px 14px; min-height:230px; }
+  .service-icon { margin-bottom:32px; }
+  .service h3 { font-size:17px; }
+  .service p { font-size:10px; }
+  .people { padding:85px 0; }
+  .people-grid { grid-template-columns:1fr; gap:55px; }
+  .people-image { height:420px; }
+  .people-image img { width:87%; }
+  .people-badge { width:145px; padding:17px; }
+  .people-badge strong { font-size:24px; }
+  .people-copy h2 { font-size:48px; }
+  .cta { padding:80px 0; }
+  .cta-inner { display:block; }
+  .cta h2 { font-size:49px; }
+  .cta-button { margin-top:30px; }
+  .footer-grid { grid-template-columns:1fr 1fr; gap:35px 20px; }
+  .footer-brand { grid-column:1/-1; }
+  .footer-bottom { flex-direction:column; }
+}
+@media(max-width:390px) {
+  .hero h1 { font-size:49px; }
+  .services-grid { grid-template-columns:1fr; }
+  .service { min-height:205px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    scroll-behavior:auto !important;
+    transition-duration:.01ms !important;
+  }
+  .reveal { opacity:1; transform:none; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo">KR<span>.</span><small>CONTÁBIL</small></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Início</a>
+      <a href="#empresa">A KR</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a href="#contato" class="nav-cta">Vamos conversar ↗</a>
+    <button class="menu" id="menu" aria-label="Abrir menu">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+      <div class="eyebrow">KR Contábil · Business beyond numbers</div>
+
+      <h1>
+        Seu sucesso
+        começa com
+        <span>boas escolhas.</span>
+      </h1>
+
+      <p>
+        Menos preocupação com burocracia.
+        Mais energia para fazer sua empresa acontecer.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contato" class="gold-button">Quero crescer <span>↗</span></a>
+        <a href="#solucoes" class="hero-link">Conheça a KR</a>
+      </div>
+    </div>
+
+    <div class="hero-collage">
+      <div class="hero-main-photo">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1300&q=90" alt="Equipe de profissionais felizes trabalhando em conjunto">
+      </div>
+
+      <div class="hero-floating">
+        <strong>Business first.</strong>
+        <small>Seu negócio em movimento</small>
+      </div>
+
+      <div class="hero-inset-photo">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85" alt="Empresários em reunião colaborativa">
+      </div>
+
+      <div class="hero-sticker">
+        KR CONTÁBIL<br>GESTÃO<br>INTELIGENTE<br>✳
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAIXA -->
+<div class="strip">
+  <div class="strip-track">
+    <span>Mais estratégia <b>✳</b></span>
+    <span>Mais crescimento <b>✳</b></span>
+    <span>Mais resultados <b>✳</b></span>
+    <span>Mais possibilidades <b>✳</b></span>
+    <span>Mais estratégia <b>✳</b></span>
+    <span>Mais crescimento <b>✳</b></span>
+    <span>Mais resultados <b>✳</b></span>
+    <span>Mais possibilidades <b>✳</b></span>
+  </div>
+</div>
+
+<!-- FRASE DE IMPACTO -->
+<section class="statement" id="empresa">
+  <div class="container statement-grid">
+
+    <div class="statement-aside reveal">
+      <div class="kicker">A KR Contábil</div>
+      <p>Uma parceria para quem tem planos grandes e não abre mão de uma gestão bem estruturada.</p>
+    </div>
+
+    <div class="reveal delay-1">
+      <h2>
+        Você cuida dos seus sonhos.
+        <span>A gente ajuda a organizar o caminho.</span>
+      </h2>
+
+      <div class="statement-bottom">
+        <p>Contabilidade, orientação e suporte para sua empresa avançar com mais confiança.</p>
+        <a href="#contato" class="circle-link" aria-label="Fale conosco">↗</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MOSAICO DE FOTOGRAFIAS -->
+<section class="showcase">
+  <div class="container showcase-grid">
+
+    <div class="showcase-photo reveal">
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=90" alt="Equipe de empresários em reunião de planejamento" loading="lazy">
+      <span class="showcase-number">01 / BUSINESS</span>
+      <div class="showcase-caption">
+        <small>Planejamento inteligente</small>
+        <strong>Grandes ideias merecem<br>uma boa estrutura.</strong>
+      </div>
+    </div>
+
+    <div class="showcase-photo reveal delay-1">
+      <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85" alt="Profissionais sorrindo durante reunião" loading="lazy">
+      <span class="showcase-number">02 / PEOPLE</span>
+      <div class="showcase-caption">
+        <small>Parceria que faz diferença</small>
+        <strong>Conexões que impulsionam.</strong>
+      </div>
+    </div>
+
+    <div class="showcase-photo reveal delay-2">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Time de negócios trabalhando junto" loading="lazy">
+      <span class="showcase-number">03 / SUCCESS</span>
+      <div class="showcase-caption">
+        <small>Foco no que importa</small>
+        <strong>Seu negócio em evolução.</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="services" id="solucoes">
+  <div class="container">
+
+    <div class="services-head reveal">
+      <div>
+        <div class="kicker">Soluções KR</div>
+        <h2>Uma empresa forte<br>precisa de <span>uma boa base.</span></h2>
+      </div>
+      <p>O suporte que sua empresa precisa para manter a gestão em dia e olhar para o futuro.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service reveal">
+        <div class="service-icon">↗</div>
+        <small>01 / CONTÁBIL</small>
+        <h3>Contabilidade</h3>
+        <p>Informações organizadas para acompanhar a saúde do negócio.</p>
+      </article>
+
+      <article class="service reveal delay-1">
+        <div class="service-icon">◇</div>
+        <small>02 / FISCAL</small>
+        <h3>Fiscal e tributário</h3>
+        <p>Rotinas fiscais e acompanhamento das obrigações tributárias.</p>
+      </article>
+
+      <article class="service reveal delay-2">
+        <div class="service-icon">◎</div>
+        <small>03 / PESSOAL</small>
+        <h3>Departamento pessoal</h3>
+        <p>Folha de pagamento e processos trabalhistas da empresa.</p>
+      </article>
+
+      <article class="service reveal delay-3">
+        <div class="service-icon">✳</div>
+        <small>04 / EMPRESARIAL</small>
+        <h3>Societário</h3>
+        <p>Abertura, alterações e regularização empresarial.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PESSOAS E CRESCIMENTO -->
+<section class="people" id="diferenciais">
+  <div class="container people-grid">
+
+    <div class="people-image reveal">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=90" alt="Equipe de profissionais felizes comemorando resultados em conjunto" loading="lazy">
+
+      <div class="people-badge">
+        <strong>GO BIG.</strong>
+        <span>Uma gestão preparada para acompanhar suas conquistas.</span>
+      </div>
+    </div>
+
+    <div class="people-copy reveal delay-1">
+      <div class="kicker">Crescer é o objetivo</div>
+
+      <h2>
+        Seu próximo capítulo pode ser
+        <span>extraordinário.</span>
+      </h2>
+
+      <p>
+        A KR Contábil está ao lado de empresas que querem evoluir.
+        Com organização e acompanhamento contábil, você ganha mais
+        tranquilidade para concentrar energia no desenvolvimento do negócio.
+      </p>
+
+      <div class="mini-points">
+        <span>Gestão organizada</span>
+        <span>Suporte contábil</span>
+        <span>Visão empresarial</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="cta" id="contato">
+  <div class="container cta-inner">
+
+    <div class="reveal">
+      <div class="kicker">Vamos fazer acontecer?</div>
+      <h2>
+        O futuro da sua empresa
+        <span>não precisa esperar.</span>
+      </h2>
+    </div>
+
+    <a href="#" class="cta-button contact-link">
+      Fale com a KR <span>↗</span>
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">KR<span>.</span><small>CONTÁBIL</small></a>
+        <p>Contabilidade para empresas que pensam grande e querem ir mais longe.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#empresa">A KR</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#diferenciais">Diferenciais</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Entre em contato</h4>
+        <a href="#" class="contact-link">WhatsApp</a>
+        <a href="#" class="email-link">E-mail</a>
+        <a href="#" class="instagram-link">Instagram</a>
+        <p class="address-text">Endereço da empresa</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> KR Contábil. Todos os direitos reservados.</span>
+      <span>Business with purpose.</span>
+    </div>
+
+  </div>
+</footer>
+
+<a href="#" class="whatsapp contact-link" aria-label="WhatsApp">↗</a>
+
+<script>
+/* PERSONALIZE OS DADOS DA KR AQUI */
+const CONFIG = {
+  whatsapp: "5511999999999",
+  email: "contato@krcontabil.com.br",
+  instagram: "https://instagram.com/",
+  endereco: "Insira o endereço da empresa"
+};
+
+/* MENU MOBILE */
+const menu = document.getElementById("menu");
+const nav = document.getElementById("navLinks");
+
+menu.addEventListener("click", () => {
+  nav.classList.toggle("open");
+  menu.textContent = nav.classList.contains("open") ? "×" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menu.textContent = "☰";
+  });
+});
+
+/* ANIMAÇÃO DE ENTRADA */
+const observer = new IntersectionObserver((entries, obs) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      obs.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+/* CONTATOS */
+const phone = CONFIG.whatsapp.replace(/\D/g, "");
+const message = encodeURIComponent("Olá! Gostaria de conhecer os serviços da KR Contábil.");
+const whatsapp = "https://wa.me/" + phone + "?text=" + message;
+
+document.querySelectorAll(".contact-link").forEach(link => {
+  link.href = whatsapp;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+});
+
+document.querySelectorAll(".email-link").forEach(link => {
+  link.href = "mailto:" + CONFIG.email;
+});
+
+document.querySelectorAll(".instagram-link").forEach(link => {
+  link.href = CONFIG.instagram;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+});
+
+document.querySelector(".address-text").textContent = CONFIG.endereco;
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
